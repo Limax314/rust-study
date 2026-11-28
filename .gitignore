@@ -43,6 +43,12 @@ out/
 .yarn/install-state.gz
 .pnp.*
 
+### Rust
+# Build output
+target/
+**/*.rs.bk
+*.pdb
+
 ### Windows
 # Windows thumbnail cache files
 Thumbs.db
@@ -69,3 +75,7 @@ cmake-build-*/
 
 # IntelliJ build output
 out/
+
+### OS / Editors
+.DS_Store
+.vscode/
