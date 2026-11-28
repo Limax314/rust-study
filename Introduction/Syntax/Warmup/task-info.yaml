@@ -1,0 +1,24 @@
+type: edu
+files:
+  - name: src/lib.rs
+    visible: true
+    placeholders:
+      - offset: 77
+        length: 2
+        placeholder_text: __
+        initial_state:
+          length: 2
+          offset: 77
+        initialized_from_dependency: false
+        encrypted_possible_answer: +a0QzidrwSblEmeeXW04ig==
+        selected: false
+        status: Unchecked
+    learner_created: false
+  - name: Cargo.toml
+    visible: false
+    learner_created: false
+  - name: tests/tests.rs
+    visible: true
+    learner_created: false
+status: Unchecked
+record: -1

@@ -1,0 +1,34 @@
+type: edu
+files:
+  - name: src/lib.rs
+    visible: true
+    placeholders:
+      - offset: 693
+        length: 10
+        placeholder_text: /* TODO */
+        initial_state:
+          length: 10
+          offset: 693
+        initialized_from_dependency: false
+        encrypted_possible_answer: VcVA+0rTrQvedl3mMuIKOVLf65r0Qrn7iM9g5pN2etY=
+        selected: false
+        status: Unchecked
+      - offset: 759
+        length: 10
+        placeholder_text: /* TODO */
+        initial_state:
+          length: 10
+          offset: 759
+        initialized_from_dependency: false
+        encrypted_possible_answer: 33+kzGyrEh7dmN/cLgBTT7kTqir7aaprY9nlYqnLA40=
+        selected: false
+        status: Unchecked
+    learner_created: false
+  - name: Cargo.toml
+    visible: false
+    learner_created: false
+  - name: tests/tests.rs
+    visible: true
+    learner_created: false
+status: Unchecked
+record: -1
